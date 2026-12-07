@@ -1,0 +1,47 @@
+/* ROOT  */
+:root {
+    /* Paleta colores */
+    --color-50: #F8FAFC;
+    --color-100: #D7E2EE;
+    --color-200: #B5CADF;
+    --color-300: #94B3D1;
+    --color-400: #739BC3;
+    --color-500: #5283B5;
+    --color-600: #416C97;
+    --color-700: #325475;
+    --color-800: #243C54;
+    --color-900: #162433;
+    --color-950: #080D12;
+
+    --text-primary: var(--color-50);
+    --text-secondary: var(--color-100);
+    --text-muted: var(var(--color-200));
+
+    --bg-body: var(--color-950);
+    --bg-card: rgba (36, 60, 84, 0.75);
+    --bg-card-hover: rgba(50, 84, 117, 0.85);
+    --bg-input: var(--color-900);
+
+    --accent-primary: var(--color-500);
+    --accent-hover: var(--color-600);
+    --accent-active: var(--color-700);
+
+    --border-card: rgba(148, 179, 209, 0.25);
+    --border-focus: var(--color-400);
+
+    --background-blur: blur(12px);
+}
+
+
+
+
+
+
+
+body {
+    background-size: 100% auto;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: background-image 1s ease-in-out;
+    background-attachment: fixed;
+}
