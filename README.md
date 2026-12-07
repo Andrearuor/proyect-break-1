@@ -1,12 +1,12 @@
-~DASHBOARD INTERACTIVO - PROYECT BREAK 1 ~
+*DASHBOARD INTERACTIVO - PROYECT BREAK 1*
 
 Un panel de control (Dashborad) web personal e interactivo, integra cuatro módulos independientes y dinámicos, combinando diseño responsive, manipulación DOM y asincronías con JavaScript.
 
-~DESCRIPCIÓN DEL PROYECTO~
+DESCRIPCIÓN DEL PROYECTO
 
 Este proyecto es una página web modular diseñada para ofrecer acceso centralizado a cuatro herramientas independientes, además de contar con un sistema dinámico de fondos de pantalla, a modo de carrusel aleatorio. Cada widgeet funciona de manera totalmente autónoma en su propia página HTML individual y, al mismo tiempo, todos se integran en el 'index.html' creando el dashboard principal.
 
-~FUNCIONALIDADES Y MÓDULOS (WIDGETS)~
+FUNCIONALIDADES Y MÓDULOS (WIDGETS)
 
 1. Reloj digital 24h + Fecha
 - Muestra la hora en tiempo real con formato 24h.
@@ -23,7 +23,7 @@ Este proyecto es una página web modular diseñada para ofrecer acceso centraliz
 - Gestor de enlaces rápidos a recursos útiles y sitios favoritos.
 
 
-~ESTRUCTURA DEL PROYECTO~
+ESTRUCTURA DEL PROYECTO
 proyect-break-1/ 
 ├── index.html                 # Dashboard principal que integra todos los widgets 
 ├── reloj.html                 # Vista independiente del Reloj Digital y Fecha 
