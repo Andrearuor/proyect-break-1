@@ -9,13 +9,53 @@
       name="description"
       content="Página web del Proyect Break 1 de Andrea Rubio"
     />
-    <link rel="stylesheet" href="./css/css/reset.css" />
-    <link rel="stylesheet" href="./css/css/styles.css" />
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
 </head>
 <body>
-     <header id = "header" class="header"></header>
-    <main id = "main" class="main">
+    <main class="weather-page-container">
+        <header class="weather-header-nav">
+            <h1></h1>
+            <a href="index.html" class="btn-home">GO HOME</a>
+        </header>
 
+        <section class="weather-card weather-card--page">
+            <div class="weather-location">
+                <h2 id="weather-city">Cargando...</h2>
+                <p id="weather-country" class="weather-country"></p>
+            </div>
+            
+            <div class="weather-main-info">
+                <img id="weather-icon" src="" alt="Icono clima" class="weather-icon"/>
+                <div class="temp-group">
+                    <span id="weather-condition" class="weather-condition"></span>
+                    <p id="weather-temp" class="weather-temp"></p>
+                </div>
+            </div>
+        
+            <div class="weather-details-grid">
+                <div class="detail-box">
+                    <span class="detail-label">Precipitaciones</span>
+                    <strong id="weather-precip">-- mm</strong>
+                </div>
+                <div class="detail-box">
+                    <span class="detail-label">Humedad</span>
+                    <strong id="weather-humidity">-- %</strong>
+                </div>
+                <div class="detail-box">
+                    <span class="detail-label">Viento</span>
+                    <strong id="weather-wind">-- km/h</strong>
+                </div>
+            </div>
+        
+            <div class="hourly-forecast-section">
+                <h3>Previsión por horas</h3>
+                <div id="hourly-forecast-container" class="hourly-forecast-scroll">
+
+                </div>
+            </div>
+               
+        </section>
     </main>
 
     <footer id="footer"></footer>

@@ -15,12 +15,12 @@
     <link rel="stylesheet" href="./css/styles.css" />
 </head>
 <body>
-    <header id = "header" class="header"></header>
-    <main id = "main" class="main">
-
+    
+    <main id = "main" class="dashboard-grid">
+     <header id = "header" class="header"></header>  
         <!-- HORA Y FECHA -->
 
-        <section class="clock-card">
+        <section class="clock-card clock-card--dashboard">
             <h1 id="clock-time" class="clock-time">00:00:00</h1>
             <p id="clock-date" class="clock-date">01/01/2026</p>
             <!-- <p id="clock-message" class="clock-message">Cargando mensaje...</p> -->
@@ -29,7 +29,43 @@
 
 
         <!-- TIEMPO -->
+       <section class="weather-card weather-card--dashboard">
+            <div class="weather-location">
+                <h2 id="weather-city">Cargando...</h2>
+                <p id="weather-country" class="weather-country"></p>
+            </div>
+            
+            <div class="weather-main-info">
+                <img id="weather-icon" src="" alt="Icono clima" class="weather-icon"/>
+                <div class="temp-group">
+                    <span id="weather-condition" class="weather-condition"></span>\
+                    <p id="weather-temp" class="weather-condition"></p>
+                </div>
+            </div>
+        
+            <div class="weather-details-grid">
+                <div class="detail-box">
+                    <span class="detail-label">Precipitaciones</span>
+                    <strong id="weather-precip">-- mm</strong>
+                </div>
+                <div class="detail-box">
+                    <span class="detail-label">Humedad</span>
+                    <strong id="weather-humidity">-- %</strong>
+                </div>
+                <div class="detail-box">
+                    <span class="detail-label">Viento</span>
+                    <strong id="weather-wind">-- km/h</strong>
+                </div>
+            </div>
+        
+            <div class="hourly-forecast-section">
+                <h3>Previsión por horas</h3>
+                <div id="hourly-forecast-container" class="hourly-forecast-scroll">
 
+                </div>
+            </div>
+               
+        </section>
         <!-- ENLACES DE INTERES -->
 
         <!-- CONTRASEÑAS SEGURAS -->
