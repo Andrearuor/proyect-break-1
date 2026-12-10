@@ -72,6 +72,61 @@ body {
     transition: all 0.2s ease-in-out;
 }
 
+/* FOOTER */
+.main-footer {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    left: auto;
+    transform: none;
+    z-index: 1000;
+    width: auto;
+}
+
+.footer-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-card);
+    border-radius: 15px;
+    padding: 0.5rem 1rem;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.2rem;
+    text-decoration: none;
+    color: var(--text-secondary);
+    padding: 0.4rem 0.8rem;
+    transition: all 0.25s ease;
+}
+
+.nav-icon {
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.nav-item:hover {
+    color: var(--text-primary);
+    background:rgba(255, 255, 255, 0.12);
+}
+
+.nav-item:hover .nav-icon {
+    transform: translateY(-2px);
+}
+
+.nav-item.active {
+    color: white;
+    background: var(--accent-active);
+}
+
+.nav-item.active .nav-icon {
+    transform: scale(1.1);
+}
 
 /* ESTILOS RELOJ */
 
@@ -141,7 +196,7 @@ body {
     box-sizing: border-box;
 }
 
-.weather-header-nav {
+.header-nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -207,7 +262,7 @@ body {
     font-size: 3.5rem;
     font-weight: 700;
     line-height: 1;
-    color: var(--accent-primary);
+    color: var(--text-primary);
     letter-spacing: -1px;
 }
 
