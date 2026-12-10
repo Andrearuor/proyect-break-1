@@ -67,6 +67,20 @@
                
         </section>
         <!-- ENLACES DE INTERES -->
+        <section class="links-card">
+            <h2>Mis enlaces de interés</h2>
+            <form id="links-form" class="links-form">
+                    <div class="input-group">
+                        <input type="text" id="link-title-input" placeholder="Título del enlace (ej. Youtube)" required/>
+                        <input type="url" id="link-url-input" placeholder="URL (ej. https://youtube.com)" required/>
+                    </div>
+                    <button type="submit" id="add-link-btn" class="btn-add-link">Añadir enlace</button>
+
+            </form>
+            
+            <ul id="links-list" class="links-list">
+            </ul>
+        </section>
 
         <!-- CONTRASEÑAS SEGURAS -->
 
@@ -77,7 +91,7 @@
 
     </main>
 
-   
+    <footer id="main-footer" class="main-footer"></footer>
     <script type="module" src="./js/main.js"></script>
 </body>
 </html>
