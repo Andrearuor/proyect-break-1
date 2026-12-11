@@ -39,7 +39,7 @@
                 <img id="weather-icon" src="" alt="Icono clima" class="weather-icon"/>
                 <div class="temp-group">
                     <span id="weather-condition" class="weather-condition"></span>
-                    <p id="weather-temp" class="weather-condition"></p>
+                    <p id="weather-temp" class="weather-temp"></p>
                 </div>
             </div>
         
@@ -66,8 +66,9 @@
             </div>
                
         </section>
+
         <!-- ENLACES DE INTERES -->
-        <section class="links-card">
+        <section class="links-card links-card--dashboard" >
             <h2>Mis enlaces de interés</h2>
             <form id="links-form" class="links-form">
                     <div class="input-group">
@@ -84,6 +85,21 @@
 
         <!-- CONTRASEÑAS SEGURAS -->
 
+        <section class="key-card">
+            <h2>Generador de contraseñas seguras</h2>
+            <div id="key-display-group" class="key-display-group">
+                <input type="text" id="key-result" readonly/>
+            </div>
+
+            <form id="key-form" class="key-form">
+                <div class="length-group">
+                    <label for="key-length">Longitud (12-50):</label> 
+                    <input type="number" id="key-length" value="12" min="12" max="50" required/> 
+                </div>
+                <button type="submit" id="btn-generate" class="btn-generate">Generar contraseña</button>
+            </form>
+
+        </section>
 
 
 

@@ -17,7 +17,26 @@
             <h1></h1>
             <a href="index.html" class="btn-home">GO HOME</a>
         </header>
-    <main id = "main" class="main">
+    <main id = "main" class="key-page-container">
+
+        <section class="key-card">
+            <h2>Generador de contraseñas seguras</h2>
+            <div id="key-display-group" class="key-display-group">
+                <input type="text" id="key-result" readonly/>
+            </div>
+
+            <form id="key-form" class="key-form">
+                <div class="length-group">
+                    <label for="key-length">Longitud (12-50):</label> 
+                    <input type="number" id="key-length" value="12" min="12" max="50" required/> 
+                </div>
+                <button type="submit" id="btn-generate" class="btn-generate">Generar contraseña</button>
+            </form>
+
+        </section>
+
+
+
 
     </main>
 

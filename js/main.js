@@ -3,6 +3,7 @@ import {initBackgroundImages} from "./utils/background-Images.js";
 import { initClock } from "./utils/digital-clock.js";
 import { initWeather } from './utils/weather.js';
 import { initLinks } from "./utils/link-generator.js";
+import { initKeyGenerator} from "./utils/key-colect.js";
 
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -11,4 +12,5 @@ document.addEventListener("DOMContentLoaded", () => {
     initWeather();
     initLinks();
     renderFooter();
+    initKeyGenerator();
 });
