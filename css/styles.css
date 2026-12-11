@@ -21,7 +21,7 @@
     --text-input: var(--color-900);
 
     --bg-body: var(--color-950);
-    --bg-card: rgba (36, 60, 84, 0.75);
+    --bg-card: rgba(36, 60, 84, 0.75);
     --bg-card-hover: rgba(50, 84, 117, 0.85);
     --bg-input: var(--color-900);
 
@@ -60,7 +60,6 @@ main {
     grid-template-columns: repeat(2, 1fr);
     gap: 24px;
     padding: 32px;
-    min-height: 100vh;
     min-width: 0;
 }
 
@@ -282,14 +281,14 @@ main {
     font-size: 1rem;
     color: var(--text-secondary);
     margin: 0.4rem;
-    text-decoration: capitalize;
+    text-transform: capitalize;
 }
 
 .weather-details-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
-    border: 1px, solid rgba(148, 179, 209, 0.25);
+    border: 1px solid rgba(148, 179, 209, 0.25);
     padding: 1.25rem;
     margin-bottom: 2rem;
     text-align: center;
@@ -305,7 +304,7 @@ main {
     font-size: 0.8rem;
     color: var(--text-muted);
     text-transform: uppercase;
-    letter-spacing: 0.5rem;
+    letter-spacing: 1px;
 }
 
 .detail-box strong {
@@ -384,7 +383,7 @@ main {
 
 .links-card--dashboard {
     grid-column:1;
-    grid-row: 1;
+    grid-row: 2;
 }
 
 .links-page-container{
@@ -453,8 +452,8 @@ main {
 
 .links-list {
     list-style: none;
-    padding: 20;
-    margin: 40;
+    padding: 20px;
+    margin: 20px;
     max-height: 250px;
     max-width: 500px;
     overflow-y: auto;
@@ -504,16 +503,13 @@ link.anchor {
     cursor:pointer;
     font-size: 20px;
     font-weight: 700;
-    color: var(--accent-secondary);
+    color: var(--text-muted);
 }
 
 
 /* CSS CONTRASEÑAS */
 
-.key-card--dashboard {
-    grid-column: 1;
-    grid-row: 2;
-}
+
 
 .key-card{
     background: var(--bg-card);
@@ -523,6 +519,19 @@ link.anchor {
     padding: 1.5rem;
     color: var(--text-primary);
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.key-card--dashboard {
+    grid-column: 2;
+    grid-row: 3;
+    background: var(--bg-card);
+    backdrop-filter: var(--background-blur, blur(12px));
+    border: 1px solid var(--border-card);
+    border-radius: 10px;
+    padding: 1.5rem;
+    color: var(--text-primary);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    max-height: max-content;
 }
 
 .key-page-container {
@@ -535,10 +544,10 @@ link.anchor {
 }
 
 
-.key-card--page {
+/* .key-card--page {
     width: 100%;
     max-width: 500px;
-}
+} */
 
 .key-card h2 {
     font-size: 1.5rem;

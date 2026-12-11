@@ -1,9 +1,9 @@
 import { renderFooter } from "./components/footer.js";
-import {initBackgroundImages} from "./utils/background-Images.js";
+import {initBackgroundImages} from "./utils/background-images.js";
 import { initClock } from "./utils/digital-clock.js";
 import { initWeather } from './utils/weather.js';
-import { initLinks } from "./utils/link-generator.js";
-import { initKeyGenerator} from "./utils/key-colect.js";
+import { initLinks } from "./utils/link-colect.js";
+import { initKeyGenerator} from "./utils/key-generator.js";
 
 
 document.addEventListener("DOMContentLoaded", () => {

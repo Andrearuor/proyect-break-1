@@ -9,7 +9,7 @@ export function renderFooter() {
     const footerEl = document.getElementById("main-footer");
     if (!footerEl) return;
 
-    const currentPath = window.location.pathname.split("/").pop() || index.html;
+    const currentPath = window.location.pathname.split("/").pop() || "index.html";
 
     const navLinksHTML = navItems.map((item) => {
         const isActive = currentPath === item.path ? "active" : "";
