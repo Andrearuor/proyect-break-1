@@ -55,6 +55,7 @@ function renderizarHourlyForecast(data) {
         container.appendChild(hourCard);
     });
 }
+// console.log(renderizarCurrentWeather)
 
 export async function initWeather() {
     const cityEl = document.getElementById("weather-city");

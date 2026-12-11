@@ -81,6 +81,7 @@ export function initClock() {
         if (messageEl) {
             messageEl.textContent = getMessage(hourNumber, minutesNumber);
         }
+        // console.log("Reloj:", timeString, dateString, "| Frase:", getMessage(hourNumber, minutesNumber));
     }
 
     updateClock();

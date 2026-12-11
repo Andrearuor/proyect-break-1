@@ -11,6 +11,8 @@ export function renderFooter() {
 
     const currentPath = window.location.pathname.split("/").pop() || "index.html";
 
+    // console.log("Footer -> ruta actual:", currentPath, "Elemento footer:", footerEl);
+
     const navLinksHTML = navItems.map((item) => {
         const isActive = currentPath === item.path ? "active" : "";
 

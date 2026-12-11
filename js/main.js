@@ -14,3 +14,5 @@ document.addEventListener("DOMContentLoaded", () => {
     renderFooter();
     initKeyGenerator();
 });
+
+// console.log("DOM cargado: iniciando módulos del dashboaard");

@@ -53,6 +53,7 @@ function addLink(title, url) {
     links.push(newLink);
     saveLinks(links);
     renderLinks();
+    
 }
 
 function deleteLink(id) {
