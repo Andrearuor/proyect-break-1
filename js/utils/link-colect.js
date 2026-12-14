@@ -1,18 +1,38 @@
-const STORAGE_KEY = "dashboard_user_links";
+const storage_key = "dashboard_user_links";
 
 function getStoredLinks() {
-    const stored = localStorage.getItem(STORAGE_KEY);
+    const stored = localStorage.getItem(storage_key);
     return stored ? JSON.parse(stored) : [];
 }
 
 function saveLinks(links) {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(links));
+    localStorage.setItem(storage_key, JSON.stringify(links));
 }
 
 function formatoUrl(url) {
-    if (!url.startsWith("http://") && !url.startsWith("https://")) {
-        return `https://${url}`;
-    } return url;
+   let cleanUrl = url.trim();
+
+   if (!cleanUrl) return null;
+
+   if (cleanUrl.includes("://") && !cleanUrl.startsWith("http://") && !cleanUrl.startsWith("https://")) {
+    return null;
+   }
+
+   if (!cleanUrl.startsWith("http://") && !cleanUrl.startsWith("https://")) {
+    cleanUrl = `https://${cleanUrl}`;
+   }
+
+   try {
+    const urlObject = new URL(cleanUrl);
+
+    if (!urlObject.hostname.includes(".")) {
+        return null;
+    }
+
+    return urlObject.href;
+   } catch (e) {
+    return null;
+   }
 }
 
 function renderLinks() {
@@ -30,7 +50,7 @@ function renderLinks() {
             <a href="${linkItem.url}" target="_blank" rel="noopener noreferrer" class="link-anchor">
                 <span class="link-title">${linkItem.title}</span>
             </a>
-            <button class="btn-delete-link" data-id="${linkItem.id}" title="Eliminar enlace">X</button>
+            <button class="btn-delete-link" data-id="${linkItem.id}" title="X">X</button>
         `;
 
         const deleteBtn = li.querySelector(".btn-delete-link");

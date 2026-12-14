@@ -24,7 +24,9 @@ FUNCIONALIDADES Y MÓDULOS (WIDGETS)
 
 
 ESTRUCTURA DEL PROYECTO
+
 proyect-break-1/ 
+├── README.md                  # Descripción del proyecto
 ├── index.html                 # Dashboard principal que integra todos los widgets 
 ├── reloj.html                 # Vista independiente del Reloj Digital y Fecha 
 ├── weather.html               # Vista independiente de la Estación Meteorológica 
@@ -41,8 +43,11 @@ proyect-break-1/
   ├── main.js                  # Inicializador principal (inyección y control global) 
   ├── data/ 
   │   └── imagesData.js        # Repositorio de datos para imágenes de fondo 
+  ├── components/ 
+  │   └── footer.js            # Renderizado de footer único 
   └── utils/ 
     ├── digital-clock.js       # Lógica y temporizador del reloj digital 
     ├── weather.js             # Consumo asíncrono de la API meteorológica 
-    ├── key-colect.js          # Lógica de generación de contraseñas seguras 
-    └── link-generator.js     # Renderizado dinámico de enlaces de interés
+    ├── key-generator.js       # Lógica de generación de contraseñas seguras 
+    └── link-colect.js         # Renderizado dinámico de enlaces de interés
+    └── background-images.js   # Lógica de background dinámico

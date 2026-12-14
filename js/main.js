@@ -1,5 +1,5 @@
 import { renderFooter } from "./components/footer.js";
-import {initBackgroundImages} from "./utils/background-images.js";
+import { initBackgroundImages } from "./utils/background-images.js";
 import { initClock } from "./utils/digital-clock.js";
 import { initWeather } from './utils/weather.js';
 import { initLinks } from "./utils/link-colect.js";
@@ -15,4 +15,3 @@ document.addEventListener("DOMContentLoaded", () => {
     initKeyGenerator();
 });
 
-// console.log("DOM cargado: iniciando módulos del dashboaard");

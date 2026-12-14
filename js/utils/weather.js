@@ -1,11 +1,11 @@
-const API_KEY = '8c0d985a10a542ac89f124305261012';
-const DEFAULT_CITY = 'Granada';
+const API_key = '8c0d985a10a542ac89f124305261012';
+const default_city = 'Granada';
 
 
 async function fetchWeatherData(city) {
     try {
         const response = await fetch(
-        `https://api.weatherapi.com/v1/forecast.json?key=${API_KEY}&q=${city}&aqi=no`
+        `https://api.weatherapi.com/v1/forecast.json?key=${API_key}&q=${city}&aqi=no`
         );
 
         if (!response.ok) {
@@ -26,7 +26,7 @@ function renderizarCurrentWeather(data) {
 
     document.getElementById("weather-icon").src = `https:${data.current.condition.icon}`;
     document.getElementById("weather-condition").textContent = data.current.condition.text;
-    document.getElementById("weather-temp").textContent = `${Math.round(data.current.temp_c)}°C`;
+    document.getElementById("weather-temp").textContent = `${data.current.temp_c.toFixed(1)}°C`;
 
     document.getElementById("weather-precip").textContent = `${data.current.precip_mm} mm`;
     document.getElementById("weather-humidity").textContent = `${data.current.humidity}%`;
@@ -49,7 +49,7 @@ function renderizarHourlyForecast(data) {
         hourCard.innerHTML = `
         <span class="hourly-time">${timeFormat}</span>
         <img src="https:${hourData.condition.icon}" alt="${hourData.condition.text}" class="hourly-icon" />
-        <span class="hourly-temp">${Math.round(hourData.temp_c)}°C</span>
+        <span class="hourly-temp">${hourData.temp_c.toFixed(1)}°C</span>
         `;
 
         container.appendChild(hourCard);
@@ -61,7 +61,7 @@ export async function initWeather() {
     const cityEl = document.getElementById("weather-city");
     if (!cityEl) return;
 
-    const weatherData = await fetchWeatherData(DEFAULT_CITY);
+    const weatherData = await fetchWeatherData(default_city);
 
     if (weatherData) {
         renderizarCurrentWeather(weatherData);

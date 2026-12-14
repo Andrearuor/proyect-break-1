@@ -23,14 +23,14 @@
     --bg-body: var(--color-950);
     --bg-card: rgba(36, 60, 84, 0.75);
     --bg-card-hover: rgba(50, 84, 117, 0.85);
-    --bg-input: var(--color-900);
+    /* --bg-input: var(--color-900); */
 
     --accent-primary: var(--color-500);
     --accent-hover: var(--color-600);
     --accent-active: var(--color-700);
 
     --border-card: rgba(148, 179, 209, 0.25);
-    --border-focus: var(--color-400);
+    /* --border-focus: var(--color-400); */
 
     --background-blur: blur(12px);
     
@@ -39,7 +39,7 @@
 
 body {
     font-family: 'Roboto', sans-serif;
-    background-size: 100% auto;
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     transition: background-image 1s ease-in-out;
@@ -60,7 +60,10 @@ main {
     grid-template-columns: repeat(2, 1fr);
     gap: 24px;
     padding: 32px;
+    /* margin: 0 auto; */
     min-width: 0;
+    justify-content: center;
+    align-items: center;
 }
 
 .btn-home{
@@ -112,7 +115,7 @@ main {
     /* background-color: var(--bg-card);
     border: 1px solid var(--border-card);
     border-radius: 15px; */
-    padding: 0.5rem 1rem;
+    /* padding: 0.5rem 1rem; */
 }
 
 .nav-item {
@@ -204,8 +207,10 @@ main {
     border: none;
     backdrop-filter: none;
     box-shadow: none;
-    align-self: start;
-    justify-self: start;
+    margin: 20px 0;
+    padding: 0;
+    align-self: center;
+    justify-self: center;
     width: 50%;
     grid-column: 2;
     grid-row: 1;
@@ -247,10 +252,11 @@ main {
 }
 
 .weather-card--dashboard {
-    width: 100%;
+    width: 650px;
     box-sizing: border-box;
     min-width: 0;
-     grid-column: 2;
+    justify-self: center;
+    grid-column: 2;
     grid-row: 2;
 }
 
@@ -285,6 +291,7 @@ main {
 .temp-group {
     display: flex;
     flex-direction: column;
+    margin-bottom: 1.2rem;
 }
 
 .weather-temp{
@@ -393,7 +400,6 @@ main {
 
 .hourly-temp { 
     font-size: 1rem; 
-    font-weight: 700; 
     color: var(--text-primary); 
 }
 
@@ -401,7 +407,10 @@ main {
 
 .links-card--dashboard {
     grid-column:1;
-    grid-row: 2;
+    grid-row: 2/4;
+    width: 650px;
+    justify-self: center;
+    height: 750px;
 }
 
 .links-page-container{
@@ -557,6 +566,7 @@ link.anchor {
 .key-card--dashboard {
     grid-column: 2;
     grid-row: 3;
+    justify-self: center;
     background: var(--bg-card);
     backdrop-filter: var(--background-blur, blur(12px));
     border: 1px solid var(--border-card);
@@ -565,6 +575,7 @@ link.anchor {
     color: var(--text-primary);
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
     max-height: max-content;
+    width: 650px;
 }
 
 .key-page-container {
@@ -669,13 +680,14 @@ link.anchor {
 
 /* RESPONSIVE */
 
-@media (max-width: 768px) {
+@media (max-width: 1200px) {
     .dashboard-grid {
         display: flex;
         flex-direction: column;
         padding: 1rem;
-        gap: 1.25rem
-    }
+        gap: 1.25rem;
+        align-items: center;
+        }
 
     .clock-card--dashboard {
         grid-column: auto;
@@ -685,6 +697,9 @@ link.anchor {
         text-align: center;
     }
 
+    .weather-card--page {
+        width: 100%;
+    }
     .links-page-container, 
     .key-page-container {
         padding: 70px 1rem 90px;
@@ -703,4 +718,17 @@ link.anchor {
     .nav-icon { 
         font-size: 1.2rem; 
     } 
+
+}
+
+@media (max-width: 768px) {
+  
+    .links-page-container, 
+    .key-page-container,
+    .weather-card--dashboard {
+        width: 100%;
+       
+    }  
+
+    
 }
